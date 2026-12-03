@@ -12,6 +12,8 @@ Syntropic System Monitor (SSM) is a Windows desktop utility for live resource mo
 
 SSM runs in user mode and does not require network access or administrator rights. Windows may restrict details for protected processes; unavailable values are shown as `N/A`. Diagnostic matches describe observed indicators and recommendations, not a confirmed root cause. See [architecture and limitations](docs/architecture.md).
 
+<img width="1920" height="996" alt="изображение" src="https://github.com/user-attachments/assets/ee143a10-475a-4786-beb2-2e609be4ef4a" />
+
 ## Build
 
 Supported target: Windows 10/11 x64, C++20, Qt 6 Widgets/Core/Sql, MinGW-w64, CMake, and Ninja. Development was tested with Qt 6.10.2 and MinGW 13.1.
